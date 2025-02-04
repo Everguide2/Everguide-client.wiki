@@ -1,5 +1,5 @@
 # Pages
-- [API](KAKAO)
+- [API](KAKAO 로그인 API)
 - [Components](Components)
 - [Hooks](Hooks)
 
