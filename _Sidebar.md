@@ -3,4 +3,4 @@
 - [Hooks](Hooks)
 
 # API
-- [API](KAKAO)
+- [KAKAO API 연동](KAKAO)
